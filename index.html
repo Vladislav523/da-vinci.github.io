@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>✈ Travel Planner</h1>
+            <p>Спланируй своё идеальное путешествие!</p>
+        </header>
+
+        <main class="card">
+
+            <h2>Планирование путешествия</h2>
+
+            <div class="form-group">
+                <label for="destination">Направление:</label>
+                <select id="destination">
+                    <option value="almaty">Алматы</option>
+                    <option value="astana">Астана</option>
+                    <option value="burabay">Бурабай</option>
+                    <option value="turkestan">Туркестан</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="days">Количество дней:</label>
+                <input type="number" id="days" min="1" value="5">
+            </div>
+
+            <div class="form-group">
+                <label for="people">Количество человек:</label>
+                <input type="number" id="people" min="1" value="2">
+            </div>
+
+            <div class="form-group">
+                <label for="comfort">Тип отдыха:</label>
+                <select id="comfort">
+                    <option value="economy">Эконом</option>
+                    <option value="comfort" selected>Комфорт</option>
+                    <option value="luxury">Люкс</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="budget">Ваш бюджет (₸):</label>
+                <input type="number" id="budget"
+                       min="1" placeholder="Введите бюджет">
+            </div>
+
+            <p class="budget-display">
+                Ваш бюджет:
+                <strong><span id="budgetValue">0</span> ₸</strong>
+            </p>
+
+            <p id="budgetHint"></p>
+
+            <div class="form-group">
+                <label for="theme">Тема приложения:</label>
+                <select id="theme">
+                    <option value="light">☀ Светлая тема</option>
+                    <option value="dark">🌙 Тёмная тема</option>
+                </select>
+            </div>
+
+            <div class="buttons">
+                <button id="calculateBtn">
+                    Рассчитать путешествие
+                </button>
+
+                <button id="resetBtn" class="reset-btn">
+                    Сбросить
+                </button>
+            </div>
+
+            <div id="destinationInfo" class="info">
+                Здесь появится информация о выбранном направлении.
+            </div>
+
+            <h3>Использование бюджета</h3>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <div id="result" class="result">
+                <p>Выберите параметры путешествия
+                   и нажмите «Рассчитать».</p>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Travel Planner © 2026 | Планируй путешествия легко!</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    
